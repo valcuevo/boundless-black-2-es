@@ -1,0 +1,12 @@
+*.nds
+*.sav
+*.zip
+*.rar
+*.7z
+node_modules/
+test_*.mjs
+*.py
+__pycache__/
+.venv/
+.DS_Store
+Thumbs.db

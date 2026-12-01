@@ -1,0 +1,57 @@
+{
+  "version": "1.0.6-ES-v1",
+  "output_filename": "Pokemon_Boundless_Black_2_v1.0.6_ES.nds",
+  "expected_hack_rom": {
+    "size": 536870912,
+    "game_code": "IMWE",
+    "arm9_off": 487432192,
+    "arm9_size": 589988,
+    "header_crc16": 27227
+  },
+  "expected_es_rom": {
+    "size": 536870912,
+    "game_code": "IRES",
+    "header_crc16": 18120
+  },
+  "expected_output_crc16": 39535,
+  "patches": {
+    "a_0_0_2": {
+      "target": "a/0/0/2",
+      "file": "parches/a_0_0_2.xordiff.gz",
+      "src_size": 6005676,
+      "dst_size": 6329752,
+      "gz_size": 6159284,
+      "src_crc32": 2319421275,
+      "dst_crc32": 1395984244
+    },
+    "a_0_0_3": {
+      "target": "a/0/0/3",
+      "file": "parches/a_0_0_3.xordiff.gz",
+      "src_size": 3083972,
+      "dst_size": 3386220,
+      "gz_size": 3234779,
+      "src_crc32": 1574452691,
+      "dst_crc32": 96433735
+    },
+    "a_1_2_0": {
+      "target": "a/1/2/0",
+      "file": "parches/a_1_2_0.xordiff.gz",
+      "src_size": 832,
+      "dst_size": 876,
+      "gz_size": 494,
+      "src_crc32": 2027358532,
+      "dst_crc32": 3886788104
+    },
+    "arm9": {
+      "target": "arm9.bin",
+      "file": "parches/arm9.xordiff.gz",
+      "src_size": 589988,
+      "dst_size": 590192,
+      "gz_size": 564536,
+      "src_crc32": 22421742,
+      "dst_crc32": 2156780803,
+      "src_body_crc32": 1398067245
+    }
+  },
+  "rutas_graficos_file": "parches/rutas_graficos_es.json"
+}

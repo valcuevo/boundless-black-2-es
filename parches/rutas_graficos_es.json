@@ -1,0 +1,1237 @@
+{
+  "rom_origen_es": "Pokemon - Edicion Negra 2 (Spain) (NDSi Enhanced).nds",
+  "rom_objetivo_hack": "Boundless Black 2 v1.0.6.nds",
+  "resumen": {
+    "compatibles_narc_completo": 21,
+    "compatibles_por_subarchivos": 7,
+    "excluidos_no_graficos_o_conflicto": 34
+  },
+  "compatibles_narc_completo": [
+    {
+      "ruta": "a/0/2/3",
+      "categoria": "fuentes",
+      "descripcion": "Fuentes NFTR del juego (subarchivo 3 = fuente pequeña Nv./PS combate)",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 8,
+      "subarchivos_es_distintos": [
+        3
+      ],
+      "magics_diff": [
+        "RTFN"
+      ],
+      "tamano_en": 650120,
+      "tamano_es": 650120
+    },
+    {
+      "ruta": "a/0/4/5",
+      "categoria": "graficos_ui",
+      "descripcion": "Carteles de cambio de estación (Primavera/Verano/Otoño/Invierno) y UI",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 27,
+      "subarchivos_es_distintos": [
+        7,
+        8,
+        25
+      ],
+      "magics_diff": [
+        "BTX0",
+        "RGCN"
+      ],
+      "tamano_en": 92312,
+      "tamano_es": 92312
+    },
+    {
+      "ruta": "a/0/4/6",
+      "categoria": "graficos_3d",
+      "descripcion": "Efectos / partículas / escenas 3D",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 80,
+      "subarchivos_es_distintos": [
+        7
+      ],
+      "magics_diff": [
+        "RGCN"
+      ],
+      "tamano_en": 624424,
+      "tamano_es": 624424
+    },
+    {
+      "ruta": "a/0/4/9",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráfico 2D de interfaz (NCGR/NCLR)",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 2,
+      "subarchivos_es_distintos": [
+        1
+      ],
+      "magics_diff": [
+        "RGCN"
+      ],
+      "tamano_en": 4780,
+      "tamano_es": 4780
+    },
+    {
+      "ruta": "a/0/8/7",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráficos 2D de interfaz / menús",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 40,
+      "subarchivos_es_distintos": [
+        31
+      ],
+      "magics_diff": [
+        "RGCN"
+      ],
+      "tamano_en": 198840,
+      "tamano_es": 198840
+    },
+    {
+      "ruta": "a/0/9/9",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráficos comprimidos de interfaz (LZ10)",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 21,
+      "subarchivos_es_distintos": [
+        18
+      ],
+      "magics_diff": [
+        "LZ10"
+      ],
+      "tamano_en": 19408,
+      "tamano_es": 19408
+    },
+    {
+      "ruta": "a/1/1/7",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráficos comprimidos de interfaz (LZ10)",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 95,
+      "subarchivos_es_distintos": [
+        92
+      ],
+      "magics_diff": [
+        "RGCN"
+      ],
+      "tamano_en": 132780,
+      "tamano_es": 132780
+    },
+    {
+      "ruta": "a/1/1/9",
+      "categoria": "graficos_ui",
+      "descripcion": "Botones del teclado de nombres (MAYÚS, minús, Otros, Borrar, Vale) — 256x256 in-place",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 11,
+      "subarchivos_es_distintos": [
+        1,
+        10
+      ],
+      "magics_diff": [
+        "RCSN",
+        "RGCN"
+      ],
+      "tamano_en": 24264,
+      "tamano_es": 24264
+    },
+    {
+      "ruta": "a/1/3/7",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráficos de interfaz de C-Gear / Musical / Metro",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 108,
+      "subarchivos_es_distintos": [
+        25,
+        33,
+        34,
+        37,
+        38
+      ],
+      "magics_diff": [
+        "RGCN"
+      ],
+      "tamano_en": 160984,
+      "tamano_es": 160984
+    },
+    {
+      "ruta": "a/1/4/2",
+      "categoria": "graficos_ui",
+      "descripcion": "Carteles / texturas 3D y gráficos 2D localizados",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 39,
+      "subarchivos_es_distintos": [
+        2,
+        5,
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      "magics_diff": [
+        "BTX0",
+        "RGCN"
+      ],
+      "tamano_en": 342860,
+      "tamano_es": 342860
+    },
+    {
+      "ruta": "a/1/5/0",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráficos 2D de título / logotipos / carteles",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 12,
+      "subarchivos_es_distintos": [
+        1,
+        3,
+        4,
+        7,
+        10
+      ],
+      "magics_diff": [
+        "RGCN",
+        "RLCN"
+      ],
+      "tamano_en": 109252,
+      "tamano_es": 109252
+    },
+    {
+      "ruta": "a/1/5/7",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráficos de interfaz de PC / Cajas / Combate",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 131,
+      "subarchivos_es_distintos": [
+        13,
+        56,
+        57,
+        83
+      ],
+      "magics_diff": [
+        "RGCN"
+      ],
+      "tamano_en": 606972,
+      "tamano_es": 606972
+    },
+    {
+      "ruta": "a/1/5/9",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráficos comprimidos de interfaz (LZ10)",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 5,
+      "subarchivos_es_distintos": [
+        4
+      ],
+      "magics_diff": [
+        "LZ10"
+      ],
+      "tamano_en": 3908,
+      "tamano_es": 4080
+    },
+    {
+      "ruta": "a/1/7/1",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráficos comprimidos de interfaz (LZ11)",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 35,
+      "subarchivos_es_distintos": [
+        9,
+        11
+      ],
+      "magics_diff": [
+        "RGCN"
+      ],
+      "tamano_en": 35440,
+      "tamano_es": 35440
+    },
+    {
+      "ruta": "a/1/8/1",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráficos 2D de interfaz / menú",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 17,
+      "subarchivos_es_distintos": [
+        6
+      ],
+      "magics_diff": [
+        "RGCN"
+      ],
+      "tamano_en": 69508,
+      "tamano_es": 69508
+    },
+    {
+      "ruta": "a/1/8/9",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráficos 2D de interfaz / menú",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 23,
+      "subarchivos_es_distintos": [
+        15
+      ],
+      "magics_diff": [
+        "RGCN"
+      ],
+      "tamano_en": 105128,
+      "tamano_es": 105128
+    },
+    {
+      "ruta": "a/1/9/0",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráficos 2D de interfaz / botones",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 14,
+      "subarchivos_es_distintos": [
+        0
+      ],
+      "magics_diff": [
+        "RGCN"
+      ],
+      "tamano_en": 20892,
+      "tamano_es": 20892
+    },
+    {
+      "ruta": "a/2/0/3",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráficos 2D de interfaz / carteles",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 4,
+      "subarchivos_es_distintos": [
+        1
+      ],
+      "magics_diff": [
+        "RGCN"
+      ],
+      "tamano_en": 20228,
+      "tamano_es": 20228
+    },
+    {
+      "ruta": "a/2/1/8",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráficos 2D de interfaz / botones",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 13,
+      "subarchivos_es_distintos": [
+        3
+      ],
+      "magics_diff": [
+        "RGCN"
+      ],
+      "tamano_en": 12564,
+      "tamano_es": 12564
+    },
+    {
+      "ruta": "a/2/3/6",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráficos 2D de interfaz",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 14,
+      "subarchivos_es_distintos": [
+        3
+      ],
+      "magics_diff": [
+        "RGCN"
+      ],
+      "tamano_en": 67064,
+      "tamano_es": 67064
+    },
+    {
+      "ruta": "a/2/7/0",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráficos comprimidos de interfaz (LZ10)",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 15,
+      "subarchivos_es_distintos": [
+        1
+      ],
+      "magics_diff": [
+        "LZ10"
+      ],
+      "tamano_en": 15752,
+      "tamano_es": 15708
+    }
+  ],
+  "compatibles_por_subarchivos": [
+    {
+      "ruta": "a/0/1/1",
+      "categoria": "graficos_ui",
+      "descripcion": "Botones táctiles de combate (¡LUCHAR!, BOLSA, POKÉMON, HUIR, MOVER, ¡ACCIÓN!, ABANDONAR) y clima",
+      "modo_parcheo": "solo_subarchivos_intactos",
+      "total_subarchivos_vanilla": 572,
+      "total_subarchivos_hack": 593,
+      "subarchivos_es_compatibles": [
+        358,
+        361,
+        362,
+        363,
+        364,
+        365,
+        366,
+        367,
+        368,
+        369,
+        370,
+        371,
+        372,
+        373,
+        374,
+        375,
+        376,
+        379,
+        384,
+        385,
+        386,
+        387,
+        388,
+        389,
+        390,
+        391,
+        392,
+        393,
+        394,
+        395,
+        396,
+        397,
+        398,
+        399,
+        400,
+        401,
+        402,
+        403,
+        404,
+        405,
+        406,
+        407,
+        408,
+        409,
+        410,
+        411,
+        412,
+        413,
+        414,
+        415,
+        416,
+        417,
+        418,
+        419,
+        420,
+        427,
+        428,
+        434,
+        435,
+        438,
+        441,
+        444,
+        492,
+        495,
+        496,
+        498,
+        499,
+        501,
+        502,
+        506,
+        507,
+        508,
+        510,
+        511,
+        512,
+        571
+      ],
+      "subarchivos_en_conflicto_con_hack": [],
+      "magics_diff": [
+        "RCSN",
+        "RECN",
+        "RGCN"
+      ],
+      "nota": "El hack añadió 21 subarchivos al final ([572..592], p. ej. Mega-Evolución) sin tocar [0..571]. Los 76 subarchivos ES compatibles tienen exactamente el mismo tamaño y dimensiones (len_diffs=0, dim_diffs=0) y se fusionan in-place manteniendo intactos [572..592]."
+    },
+    {
+      "ruta": "a/0/2/6",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráficos de batalla / barras y botones de combate",
+      "modo_parcheo": "solo_subarchivos_intactos",
+      "total_subarchivos_vanilla": 15,
+      "total_subarchivos_hack": 15,
+      "subarchivos_es_compatibles": [
+        5
+      ],
+      "subarchivos_en_conflicto_con_hack": [
+        0,
+        1,
+        2
+      ],
+      "magics_diff": [
+        "LZ10",
+        "RLCN"
+      ],
+      "nota": "El hack modificó o amplió este NARC; NO reemplazar el NARC entero. Solo fusionar los subarchivos listados en subarchivos_es_compatibles."
+    },
+    {
+      "ruta": "a/0/3/9",
+      "categoria": "graficos_3d",
+      "descripcion": "Escenas 3D / carteles de edificios o gimnasios",
+      "modo_parcheo": "solo_subarchivos_intactos",
+      "total_subarchivos_vanilla": 68,
+      "total_subarchivos_hack": 98,
+      "subarchivos_es_compatibles": [
+        33,
+        37
+      ],
+      "subarchivos_en_conflicto_con_hack": [],
+      "magics_diff": [
+        "RGCN"
+      ],
+      "nota": "El hack modificó o amplió este NARC; NO reemplazar el NARC entero. Solo fusionar los subarchivos listados en subarchivos_es_compatibles."
+    },
+    {
+      "ruta": "a/0/8/2",
+      "categoria": "graficos_ui",
+      "descripcion": "Iconos de tipos Pokémon (FUEGO, AGUA, etc.) y gráficos de estado",
+      "modo_parcheo": "solo_subarchivos_intactos",
+      "total_subarchivos_vanilla": 182,
+      "total_subarchivos_hack": 182,
+      "subarchivos_es_compatibles": [
+        2,
+        3,
+        4,
+        12,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        52,
+        53,
+        54,
+        55
+      ],
+      "subarchivos_en_conflicto_con_hack": [
+        51
+      ],
+      "magics_diff": [
+        "RGCN"
+      ],
+      "nota": "El hack modificó o amplió este NARC; NO reemplazar el NARC entero. Solo fusionar los subarchivos listados en subarchivos_es_compatibles."
+    },
+    {
+      "ruta": "a/0/8/3",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráficos de Pokédex / categorías / botones",
+      "modo_parcheo": "solo_subarchivos_intactos",
+      "total_subarchivos_vanilla": 121,
+      "total_subarchivos_hack": 145,
+      "subarchivos_es_compatibles": [
+        8
+      ],
+      "subarchivos_en_conflicto_con_hack": [],
+      "magics_diff": [
+        "RGCN"
+      ],
+      "nota": "El hack modificó o amplió este NARC; NO reemplazar el NARC entero. Solo fusionar los subarchivos listados en subarchivos_es_compatibles."
+    },
+    {
+      "ruta": "a/1/3/2",
+      "categoria": "graficos_ui",
+      "descripcion": "Sprites/UI de Pokéwood o edificios",
+      "modo_parcheo": "solo_subarchivos_intactos",
+      "total_subarchivos_vanilla": 163,
+      "total_subarchivos_hack": 201,
+      "subarchivos_es_compatibles": [
+        28,
+        29
+      ],
+      "subarchivos_en_conflicto_con_hack": [],
+      "magics_diff": [
+        "RGCN"
+      ],
+      "nota": "El hack modificó o amplió este NARC; NO reemplazar el NARC entero. Solo fusionar los subarchivos listados en subarchivos_es_compatibles."
+    },
+    {
+      "ruta": "a/1/7/4",
+      "categoria": "graficos_3d",
+      "descripcion": "Texturas 3D de mapas/edificios (BTX0)",
+      "modo_parcheo": "solo_subarchivos_intactos",
+      "total_subarchivos_vanilla": 70,
+      "total_subarchivos_hack": 96,
+      "subarchivos_es_compatibles": [
+        6
+      ],
+      "subarchivos_en_conflicto_con_hack": [],
+      "magics_diff": [
+        "BTX0"
+      ],
+      "nota": "El hack modificó o amplió este NARC; NO reemplazar el NARC entero. Solo fusionar los subarchivos listados en subarchivos_es_compatibles."
+    }
+  ],
+  "excluidos_no_graficos_o_conflicto": [
+    {
+      "ruta": "a/0/2/4",
+      "categoria": "datos_indice",
+      "descripcion": "Tablas de ordenación/índices internos (NO gráfico, ampliado por hack)",
+      "subarchivos_en_vs_es": 209,
+      "hack_igual_a_en": false,
+      "magics_diff": [
+        "0x00000000",
+        "0x0100300a",
+        "0x01005900",
+        "0x01005a00",
+        "0x01006600",
+        "0x02000000",
+        "0x0a000000",
+        "0x0a003100"
+      ],
+      "motivo": "No es gráfico 2D/3D ni fuente (audio/datos/scripts)"
+    },
+    {
+      "ruta": "a/0/5/6",
+      "categoria": "scripts_datos",
+      "descripcion": "Scripts/datos de eventos (NO gráfico, ampliado por hack)",
+      "subarchivos_en_vs_es": 2,
+      "hack_igual_a_en": false,
+      "magics_diff": [
+        "0x2c000000",
+        "0x4b000000"
+      ],
+      "motivo": "No es gráfico 2D/3D ni fuente (audio/datos/scripts)"
+    },
+    {
+      "ruta": "a/1/1/2",
+      "categoria": "audio",
+      "descripcion": "Bancos de audio localizados (SSEQ/SBNK/SWAR)",
+      "subarchivos_en_vs_es": 1,
+      "hack_igual_a_en": true,
+      "magics_diff": [
+        "0x01000400"
+      ],
+      "motivo": "No es gráfico 2D/3D ni fuente (audio/datos/scripts)"
+    },
+    {
+      "ruta": "a/1/1/3",
+      "categoria": "audio",
+      "descripcion": "Bancos de audio localizados (SSEQ/SBNK/SWAR)",
+      "subarchivos_en_vs_es": 1,
+      "hack_igual_a_en": true,
+      "magics_diff": [
+        "0x01000300"
+      ],
+      "motivo": "No es gráfico 2D/3D ni fuente (audio/datos/scripts)"
+    },
+    {
+      "ruta": "a/1/1/4",
+      "categoria": "audio",
+      "descripcion": "Bancos de audio localizados (SSEQ/SBNK/SWAR)",
+      "subarchivos_en_vs_es": 1,
+      "hack_igual_a_en": true,
+      "magics_diff": [
+        "0x01000300"
+      ],
+      "motivo": "No es gráfico 2D/3D ni fuente (audio/datos/scripts)"
+    },
+    {
+      "ruta": "a/1/1/5",
+      "categoria": "audio",
+      "descripcion": "Bancos de audio localizados (SSEQ/SBNK/SWAR)",
+      "subarchivos_en_vs_es": 1,
+      "hack_igual_a_en": true,
+      "magics_diff": [
+        "0x01000400"
+      ],
+      "motivo": "No es gráfico 2D/3D ni fuente (audio/datos/scripts)"
+    },
+    {
+      "ruta": "a/1/2/5",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráficos de interfaz (subarchivo localizado modificado por el hack)",
+      "modo_parcheo": "solo_subarchivos_intactos",
+      "total_subarchivos_vanilla": 29,
+      "total_subarchivos_hack": 29,
+      "subarchivos_es_compatibles": [],
+      "subarchivos_en_conflicto_con_hack": [
+        23
+      ],
+      "magics_diff": [
+        "RGCN"
+      ],
+      "nota": "Todos los subarchivos localizados fueron modificados por el hack; requiere edición manual."
+    },
+    {
+      "ruta": "a/1/6/3",
+      "categoria": "datos_indice",
+      "descripcion": "Tablas de índices internos (NO gráfico, ampliado por hack)",
+      "subarchivos_en_vs_es": 31,
+      "hack_igual_a_en": false,
+      "magics_diff": [
+        "0x00000000",
+        "0x01000000",
+        "0x02000000",
+        "0x03000000",
+        "0x04000000",
+        "0x05000000",
+        "0x06000000",
+        "0x07000000"
+      ],
+      "motivo": "No es gráfico 2D/3D ni fuente (audio/datos/scripts)"
+    },
+    {
+      "ruta": "a/1/7/0",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráficos 2D de interfaz / Pokéwood",
+      "subarchivos_en_vs_es": 2,
+      "hack_igual_a_en": true,
+      "magics_diff": [
+        "0x00800080"
+      ],
+      "motivo": "No es gráfico 2D/3D ni fuente (audio/datos/scripts)"
+    },
+    {
+      "ruta": "a/2/2/2",
+      "categoria": "datos_mapa",
+      "descripcion": "Datos de mapas/escenarios (NO gráfico UI, modificado por hack)",
+      "subarchivos_en_vs_es": 82,
+      "hack_igual_a_en": false,
+      "magics_diff": [
+        "LZ11"
+      ],
+      "motivo": "No es gráfico 2D/3D ni fuente (audio/datos/scripts)"
+    },
+    {
+      "ruta": "a/2/2/5",
+      "categoria": "datos_mapa",
+      "descripcion": "Datos de mapas/escenarios (NO gráfico UI, ampliado por hack)",
+      "subarchivos_en_vs_es": 1,
+      "hack_igual_a_en": false,
+      "magics_diff": [
+        "0x41425400"
+      ],
+      "motivo": "No es gráfico 2D/3D ni fuente (audio/datos/scripts)"
+    },
+    {
+      "ruta": "a/0/2/9",
+      "categoria": "graficos_ui",
+      "descripcion": "Interfaz de pantalla de título / menú inicial",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 18,
+      "subarchivos_es_distintos": [
+        4,
+        10,
+        11,
+        14,
+        15
+      ],
+      "magics_diff": [
+        "RCSN",
+        "RGCN"
+      ],
+      "tamano_en": 79620,
+      "tamano_es": 79620,
+      "motivo": "Tilemap NSCR del menú inicial ensanchado para el overlay español; desalinea los bordes de las cajas en el motor inglés."
+    },
+    {
+      "ruta": "a/0/3/2",
+      "categoria": "graficos_ui",
+      "descripcion": "Interfaz de menú / C-Gear / botones táctiles",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 33,
+      "subarchivos_es_distintos": [
+        25
+      ],
+      "magics_diff": [
+        "RCSN"
+      ],
+      "tamano_en": 97944,
+      "tamano_es": 97944,
+      "motivo": "Solo tilemap NSCR de layout (sin bitmap); dependiente de coordenadas del overlay español."
+    },
+    {
+      "ruta": "a/0/6/2",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráficos 2D de menú / botones táctiles",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 17,
+      "subarchivos_es_distintos": [
+        11
+      ],
+      "magics_diff": [
+        "RCSN"
+      ],
+      "tamano_en": 44504,
+      "tamano_es": 44504,
+      "motivo": "Solo tilemap NSCR de layout (sin bitmap); dependiente de coordenadas del overlay español."
+    },
+    {
+      "ruta": "a/1/2/0",
+      "categoria": "datos_ui",
+      "descripcion": "Tablas de coordenadas/layout de interfaz",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 9,
+      "subarchivos_es_distintos": [
+        0,
+        1,
+        2,
+        8
+      ],
+      "magics_diff": [
+        "0x0d000500",
+        "0x21004100"
+      ],
+      "tamano_en": 832,
+      "tamano_es": 872,
+      "motivo": "Tabla binaria de coordenadas/layout UI; dependiente del overlay español."
+    },
+    {
+      "ruta": "a/2/6/9",
+      "categoria": "datos_ui",
+      "descripcion": "Datos de tabla / interfaz",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 42,
+      "subarchivos_es_distintos": [
+        41
+      ],
+      "magics_diff": [
+        "0x034ff5a6"
+      ],
+      "tamano_en": 71132,
+      "tamano_es": 71132,
+      "motivo": "Tabla binaria de datos UI; dependiente del overlay español."
+    },
+    {
+      "ruta": "a/0/3/4",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráficos comprimidos de interfaz / iconos de estado",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 22,
+      "subarchivos_es_distintos": [
+        6,
+        7,
+        10,
+        12
+      ],
+      "magics_diff": [
+        "LZ10",
+        "RECN"
+      ],
+      "tamano_en": 9472,
+      "tamano_es": 9520,
+      "motivo": "CULPABLE DEL MENÚ PRINCIPAL: cambia NSCR de los botones de 208x24 (26 tiles USA) a 216x24 (27 tiles Spain) y 208x112->216x112 + NCER, desplazando los marcos 1 tile a la izquierda."
+    },
+    {
+      "ruta": "a/0/3/8",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráficos comprimidos de menú / botones UI",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 20,
+      "subarchivos_es_distintos": [
+        0
+      ],
+      "magics_diff": [
+        "LZ11"
+      ],
+      "tamano_en": 17016,
+      "tamano_es": 17064,
+      "motivo": "LZ11 con cambio de tamaño (LEN_DIFF) no verificado como bitmap puro."
+    },
+    {
+      "ruta": "a/0/4/2",
+      "categoria": "graficos_ui",
+      "descripcion": "Pantalla de resumen / mochila / botones UI",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 47,
+      "subarchivos_es_distintos": [
+        12,
+        32,
+        33,
+        34,
+        38,
+        39,
+        40,
+        44,
+        45,
+        46
+      ],
+      "magics_diff": [
+        "RECN",
+        "RGCN",
+        "RNAN"
+      ],
+      "tamano_en": 175336,
+      "tamano_es": 176640,
+      "motivo": "Cambia estructuras NCER/NANR y dimensiones (LEN_DIFF/DIM_DIFF); riesgo de descuadre en mochila/resumen."
+    },
+    {
+      "ruta": "a/0/7/7",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráficos de combate / interfaz de batalla / botones",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 181,
+      "subarchivos_es_distintos": [
+        10,
+        11,
+        65,
+        67,
+        71,
+        74,
+        77,
+        78
+      ],
+      "magics_diff": [
+        "RCSN",
+        "RGCN"
+      ],
+      "tamano_en": 171616,
+      "tamano_es": 171616,
+      "motivo": "Modifica 6 tilemaps NSCR de interfaz de combate; riesgo de desalineación contra el overlay de combate USA."
+    },
+    {
+      "ruta": "a/0/9/4",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráficos de interfaz de C-Gear / Entralink / PC",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 267,
+      "subarchivos_es_distintos": [
+        228,
+        229
+      ],
+      "magics_diff": [
+        "RCSN",
+        "RGCN"
+      ],
+      "tamano_en": 3319756,
+      "tamano_es": 3319756,
+      "motivo": "Modifica tilemap NSCR (512x256) de C-Gear/Entralink/PC."
+    },
+    {
+      "ruta": "a/1/0/0",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráficos de interfaz / Tarjeta de Entrenador / Medallas",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 71,
+      "subarchivos_es_distintos": [
+        20,
+        21,
+        43,
+        53,
+        66
+      ],
+      "magics_diff": [
+        "0x8800a800",
+        "RCSN",
+        "RGCN"
+      ],
+      "tamano_en": 447420,
+      "tamano_es": 447420,
+      "motivo": "Modifica tilemap NSCR (210 tiles) y tabla binaria 0x8800a800 en Tarjeta de Entrenador."
+    },
+    {
+      "ruta": "a/1/2/9",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráficos 2D de interfaz / menú",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 8,
+      "subarchivos_es_distintos": [
+        5,
+        7
+      ],
+      "magics_diff": [
+        "RCSN",
+        "RGCN"
+      ],
+      "tamano_en": 56992,
+      "tamano_es": 56992,
+      "motivo": "Modifica tilemap NSCR de menú."
+    },
+    {
+      "ruta": "a/1/3/9",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráficos 2D de carteles / menú",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 12,
+      "subarchivos_es_distintos": [
+        6,
+        7,
+        10
+      ],
+      "magics_diff": [
+        "RCSN",
+        "RGCN"
+      ],
+      "tamano_en": 52420,
+      "tamano_es": 52420,
+      "motivo": "Modifica tilemap NSCR de carteles/menú."
+    },
+    {
+      "ruta": "a/1/4/3",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráficos 2D de interfaz / pantalla inferior",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 28,
+      "subarchivos_es_distintos": [
+        8,
+        23
+      ],
+      "magics_diff": [
+        "RCSN",
+        "RGCN"
+      ],
+      "tamano_en": 157032,
+      "tamano_es": 157032,
+      "motivo": "Modifica tilemap NSCR (256x192) de pantalla inferior."
+    },
+    {
+      "ruta": "a/1/7/8",
+      "categoria": "graficos_3d",
+      "descripcion": "Escenas 3D / carteles de transición",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 35,
+      "subarchivos_es_distintos": [
+        6,
+        7,
+        8,
+        34
+      ],
+      "magics_diff": [
+        "BMD0",
+        "RECN",
+        "RGCN",
+        "RNAN"
+      ],
+      "tamano_en": 138256,
+      "tamano_es": 138516,
+      "motivo": "Modifica NCER/NANR/BMD0 con cambio de dimensiones y tamaño."
+    },
+    {
+      "ruta": "a/2/2/7",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráficos comprimidos de interfaz / pantallas (LZ10, 69 subarchivos ES)",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 86,
+      "subarchivos_es_distintos": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        12,
+        13,
+        14,
+        15,
+        16,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        43,
+        44,
+        45,
+        46,
+        47,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        69,
+        70,
+        75,
+        76,
+        77,
+        78,
+        80,
+        82,
+        83,
+        84
+      ],
+      "magics_diff": [
+        "LZ10"
+      ],
+      "tamano_en": 1429752,
+      "tamano_es": 1421592,
+      "motivo": "Datos LZ10 crudos (no NCGR estándar); 69 subarchivos con cambio de tamaño."
+    },
+    {
+      "ruta": "a/2/3/0",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráficos 2D de interfaz / menú",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 3,
+      "subarchivos_es_distintos": [
+        1,
+        2
+      ],
+      "magics_diff": [
+        "RCSN",
+        "RGCN"
+      ],
+      "tamano_en": 5848,
+      "tamano_es": 5848,
+      "motivo": "Modifica tilemap NSCR (82 tiles) de interfaz."
+    },
+    {
+      "ruta": "a/2/3/3",
+      "categoria": "graficos_3d",
+      "descripcion": "Escenas 3D / carteles localizados",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 64,
+      "subarchivos_es_distintos": [
+        10,
+        11,
+        26,
+        27
+      ],
+      "magics_diff": [
+        "RECN",
+        "RGCN"
+      ],
+      "tamano_en": 483696,
+      "tamano_es": 484392,
+      "motivo": "Modifica NCER con cambio de dimensiones y tamaño."
+    },
+    {
+      "ruta": "a/2/4/3",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráficos comprimidos de interfaz (LZ10)",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 4,
+      "subarchivos_es_distintos": [
+        1,
+        2
+      ],
+      "magics_diff": [
+        "LZ10",
+        "RECN"
+      ],
+      "tamano_en": 4776,
+      "tamano_es": 4628,
+      "motivo": "Modifica NCER con cambio de dimensiones y tamaño."
+    },
+    {
+      "ruta": "a/2/7/1",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráficos 2D de interfaz / botones",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 79,
+      "subarchivos_es_distintos": [
+        12,
+        22,
+        23,
+        24,
+        58,
+        73
+      ],
+      "magics_diff": [
+        "RCSN",
+        "RGCN"
+      ],
+      "tamano_en": 516772,
+      "tamano_es": 516772,
+      "motivo": "Modifica 4 tilemaps NSCR (hasta 295 tiles) de interfaz/botones."
+    },
+    {
+      "ruta": "a/2/8/7",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráficos 2D de interfaz / carteles (12 subarchivos ES)",
+      "modo_parcheo": "narc_completo",
+      "total_subarchivos": 31,
+      "subarchivos_es_distintos": [
+        16,
+        17,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "magics_diff": [
+        "RECN",
+        "RGCN"
+      ],
+      "tamano_en": 58668,
+      "tamano_es": 58592,
+      "motivo": "Modifica NCER con cambio de dimensiones y tamaño."
+    },
+    {
+      "ruta": "a/1/1/6",
+      "categoria": "graficos_3d",
+      "descripcion": "Escenas / animaciones 3D de combate o intro",
+      "modo_parcheo": "solo_subarchivos_intactos",
+      "total_subarchivos_vanilla": 284,
+      "total_subarchivos_hack": 310,
+      "subarchivos_es_compatibles": [
+        244
+      ],
+      "subarchivos_en_conflicto_con_hack": [],
+      "magics_diff": [
+        "BMD0"
+      ],
+      "nota": "El hack modificó o amplió este NARC; NO reemplazar el NARC entero. Solo fusionar los subarchivos listados en subarchivos_es_compatibles.",
+      "motivo": "Modifica modelo 3D BMD0 con cambio de tamaño."
+    },
+    {
+      "ruta": "a/2/1/5",
+      "categoria": "graficos_ui",
+      "descripcion": "Gráficos 2D de mapas / carteles / menú",
+      "modo_parcheo": "solo_subarchivos_intactos",
+      "total_subarchivos_vanilla": 165,
+      "total_subarchivos_hack": 225,
+      "subarchivos_es_compatibles": [
+        1,
+        3
+      ],
+      "subarchivos_en_conflicto_con_hack": [],
+      "magics_diff": [
+        "0x00000000",
+        "RGCN"
+      ],
+      "nota": "El hack modificó o amplió este NARC; NO reemplazar el NARC entero. Solo fusionar los subarchivos listados en subarchivos_es_compatibles.",
+      "motivo": "Incluye subarchivo binario no gráfico (0x00000000) con cambio de tamaño."
+    }
+  ]
+}

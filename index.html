@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pokémon Boundless Black 2 v1.0.6 — Parcheador al Español (ES-ES)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <main class="container">
+    <header class="hero">
+      <div class="badge-row">
+        <span class="badge badge-cyan">v1.0.6 · Español de España (ES-ES)</span>
+        <span class="badge badge-dark">100 % Local · Sin subidas</span>
+      </div>
+      <h1>Pokémon Boundless Black 2</h1>
+      <p class="subtitle">
+        Parcheador web oficial en Español de España (Teselia + Johto completo + Gen 6–9 + DexNav + botones de combate).
+        Todo se procesa directamente en la memoria de tu navegador.
+      </p>
+    </header>
+
+    <section class="steps-card" aria-label="Instrucciones">
+      <h2>Cómo generar tu ROM en español</h2>
+      <ol class="steps-list">
+        <li>
+          <span class="step-num">1</span>
+          <div>
+            <strong>Consigue <code>Boundless Black 2 v1.0.6.nds</code> en inglés</strong>
+            <p>
+              Parchea tu ROM de <em>Pokémon Black 2 (USA)</em> desde la
+              <a class="official-link" href="https://magickappy.github.io/boundless-black-2/download" target="_blank" rel="noopener noreferrer">página oficial de Boundless Black 2 (creada por magickappy)</a>
+              para obtener el archivo <code>.nds</code> descomprimido de la versión <strong>v1.0.6</strong> (512 MB exactos).
+            </p>
+          </div>
+        </li>
+        <li>
+          <span class="step-num">2</span>
+          <div>
+            <strong>Carga ambas ROMs obligatorias</strong>
+            <p>
+              Arriba carga <code>Boundless Black 2</code> en inglés (compatible con <strong>v1.0.6</strong> y <strong>v1.0.8</strong>) y abajo tu copia de <code>Pokémon Edición Negra 2 (España)</code>.
+            </p>
+          </div>
+        </li>
+        <li>
+          <span class="step-num">3</span>
+          <div>
+            <strong>Pulsa «Traducir ROM al Español» y guarda el resultado</strong>
+            <p>En pocos segundos se descargará automáticamente <code>Pokemon_Boundless_Black_2_v1.0.6_ES.nds</code> lista para jugar en melonDS o hardware real.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="patcher-card" aria-label="Selectores de ROM">
+      <div class="dropzone" id="dz-hack">
+        <input type="file" id="input-hack" accept=".nds,.zip,.rar,.7z" hidden />
+        <div class="dz-header">
+          <span class="pill pill-required">Obligatorio</span>
+          <h3>1. ROM base: Boundless Black 2 v1.0.6 (Inglés)</h3>
+        </div>
+        <p class="dz-hint">Haz clic aquí o arrastra <code>Boundless Black 2 v1.0.6.nds</code> (512 MB)</p>
+        <div class="dz-status" id="status-hack">Ningún archivo seleccionado</div>
+      </div>
+
+      <div class="dropzone" id="dz-es">
+        <input type="file" id="input-es" accept=".nds,.zip,.rar,.7z" hidden />
+        <div class="dz-header">
+          <span class="pill pill-required">Obligatorio</span>
+          <h3>2. ROM de gráficos: Pokémon Edición Negra 2 (España)</h3>
+        </div>
+        <p class="dz-hint">Haz clic aquí o arrastra <code>Pokemon - Edicion Negra 2 (Spain).nds</code> (512 MB) para aplicar todos los gráficos en español</p>
+        <div class="dz-status" id="status-es">Ningún archivo seleccionado</div>
+      </div>
+
+      <div class="actions">
+        <button type="button" id="btn-patch" class="btn-primary" disabled>
+          Carga ambas ROMs para traducir
+        </button>
+      </div>
+
+      <div class="progress-wrap hidden" id="progress-wrap" aria-live="polite">
+        <div class="progress-top">
+          <span id="progress-label">Preparando...</span>
+          <span id="progress-pct">0 %</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+      </div>
+
+      <div class="alert hidden" id="alert-box" role="alert"></div>
+    </section>
+
+    <section class="info-grid">
+      <article class="info-box">
+        <h4>Privacidad y legalidad</h4>
+        <p>Esta herramienta no contiene ninguna ROM ni gráficos de Nintendo. Todo el parcheo ocurre localmente en tu equipo; tus archivos nunca salen de tu navegador.</p>
+      </article>
+      <article class="info-box">
+        <h4>Recomendado en PC</h4>
+        <p>Al trabajar con ROMs de 512 MB en memoria, se recomienda usar un PC con <strong>Chrome, Edge o Firefox</strong> actualizados. En móviles puede faltar RAM.</p>
+      </article>
+      <article class="info-box">
+        <h4>Compatible con tus partidas (.sav)</h4>
+        <p>¿Ya empezaste en inglés? Renombra tu archivo <code>.sav</code> para que tenga exactamente el mismo nombre que <code>Pokemon_Boundless_Black_2_v1.0.6_ES.nds</code> y continúa donde lo dejaste.</p>
+      </article>
+    </section>
+
+    <section class="credit-banner" aria-label="Créditos del juego original">
+      <div class="credit-text">
+        <h3>Créditos al creador original: magickappy</h3>
+        <p>
+          Todo el mérito del ROM hack original <strong>Pokémon Boundless Black 2</strong> (región de Johto completa, Pokédex ampliada Gen 6–9, DexNav, Mega-Evoluciones y mejoras de calidad de vida) pertenece a <strong>magickappy</strong>.
+          Esta web es únicamente una herramienta de traducción comunitaria al Español de España.
+        </p>
+      </div>
+      <div class="credit-links">
+        <a class="btn-outline" href="https://magickappy.github.io/boundless-black-2/" target="_blank" rel="noopener noreferrer">
+          Web oficial de Boundless Black 2
+        </a>
+        <a class="btn-outline btn-outline-cyan" href="https://magickappy.github.io/boundless-black-2/download" target="_blank" rel="noopener noreferrer">
+          Parcheador oficial (magickappy)
+        </a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>
+        Juego original creado por <strong>magickappy</strong> ·
+        <a class="official-link" href="https://magickappy.github.io/boundless-black-2/download" target="_blank" rel="noopener noreferrer">Descargar / parchear Boundless Black 2 oficial</a> ·
+        Traducción ES-ES con motor DSi-seguro (512 MiB, CRC-16 y región TWL intactos).
+      </p>
+    </footer>
+  </main>
+
+  <script type="module" src="app.js?v=4"></script>
+</body>
+</html>
