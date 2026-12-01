@@ -20,7 +20,7 @@ let isWorking = false;
 
 async function loadManifest() {
   try {
-    const res = await fetch("./parches/manifest.json?v=4");
+    const res = await fetch("./parches/manifest.json?v=5");
     if (!res.ok) throw new Error("No se encontró parches/manifest.json");
     manifest = await res.json();
   } catch (err) {
@@ -204,7 +204,7 @@ btnPatch.addEventListener("click", async () => {
     const hackBuffer = await hackFile.arrayBuffer();
     const esBuffer = esFile ? await esFile.arrayBuffer() : null;
 
-    const worker = new Worker("./worker.js?v=4", { type: "module" });
+    const worker = new Worker("./worker.js?v=5", { type: "module" });
     const transfers = esBuffer ? [hackBuffer, esBuffer] : [hackBuffer];
 
     worker.onmessage = (e) => {

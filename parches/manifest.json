@@ -51,6 +51,15 @@
       "src_crc32": 22421742,
       "dst_crc32": 2156780803,
       "src_body_crc32": 1398067245
+    },
+    "a_2_9_6": {
+      "target": "a/2/9/6",
+      "file": "parches/a_2_9_6.xordiff.gz",
+      "src_size": 344252,
+      "dst_size": 344252,
+      "gz_size": 683,
+      "src_crc32": 2363519796,
+      "dst_crc32": 4200772773
     }
   },
   "rutas_graficos_file": "parches/rutas_graficos_es.json"

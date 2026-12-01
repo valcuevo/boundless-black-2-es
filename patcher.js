@@ -398,16 +398,20 @@ export async function patchBoundlessBlack2({
   const fsHack = parseNitroFS(hackRomBytes);
   const fsEs = esRomBytes ? parseNitroFS(esRomBytes) : null;
 
-  // 1. Reconstruir a/0/0/2, a/0/0/3, a/1/2/0 (teclado ES) y arm9.bin desde los parches XOR comprimidos
+  // 1. Reconstruir a/0/0/2, a/0/0/3, a/1/2/0 (teclado ES), a/2/9/6 (DexNav ES) y arm9.bin
   const replacements = new Map(); // path -> Uint8Array
 
-  for (const [idx, key] of ["a_0_0_2", "a_0_0_3", "a_1_2_0"].entries()) {
+  for (const [idx, key] of ["a_0_0_2", "a_0_0_3", "a_1_2_0", "a_2_9_6"].entries()) {
     const pmeta = manifest.patches[key];
     if (!pmeta || !gzPatches[key]) continue;
-    onProgress(22 + idx * 9, `Descomprimiendo y aplicando parche (${pmeta.target})...`);
+    onProgress(20 + idx * 7, `Descomprimiendo y aplicando parche (${pmeta.target})...`);
     const origSlice = readNitroFile(hackRomBytes, fsHack, pmeta.target);
     const srcCrc = crc32(origSlice);
     if (srcCrc !== pmeta.src_crc32) {
+      if (key === "a_2_9_6") {
+        // Variante v1.0.8+ con a/2/9/6 distinto: omitir de forma segura
+        continue;
+      }
       throw new Error(
         `Checksum de origen inesperado en ${pmeta.target} (0x${srcCrc.toString(16)} != 0x${pmeta.src_crc32.toString(16)}).`
       );
