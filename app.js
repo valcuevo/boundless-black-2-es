@@ -20,7 +20,7 @@ let isWorking = false;
 
 async function loadManifest() {
   try {
-    const res = await fetch("./parches/manifest.json?v=5");
+    const res = await fetch("./parches/manifest.json?v=6");
     if (!res.ok) throw new Error("No se encontró parches/manifest.json");
     manifest = await res.json();
   } catch (err) {
@@ -82,7 +82,7 @@ async function quickValidateHeader(file, role) {
     if (file.size !== exp.size) {
       return {
         ok: false,
-        msg: `Tamaño incorrecto (${(file.size / 1048576).toFixed(1)} MB). Se esperaba Boundless Black 2 v1.0.6.nds (512,0 MB).`,
+        msg: `Tamaño incorrecto (${(file.size / 1048576).toFixed(1)} MB). Se esperaba Boundless Black 2 v1.0.8.nds (512,0 MB).`,
       };
     }
     if (code === manifest.expected_es_rom.game_code) {
@@ -97,10 +97,10 @@ async function quickValidateHeader(file, role) {
     if (code !== exp.game_code || arm9Off !== exp.arm9_off || arm9Sz !== exp.arm9_size || crc !== exp.header_crc16) {
       return {
         ok: false,
-        msg: `ROM no reconocida como Boundless Black 2 v1.0.6 inglesa limpia (código ${code || "?"}).`,
+        msg: `ROM no reconocida como Boundless Black 2 v1.0.8 inglesa limpia (código ${code || "?"}).`,
       };
     }
-    return { ok: true, msg: `Verificada: ${file.name} (512,0 MB · Boundless Black 2 v1.0.6)` };
+    return { ok: true, msg: `Verificada: ${file.name} (512,0 MB · Boundless Black 2 v1.0.8)` };
   } else {
     const exp = manifest.expected_es_rom;
     if (file.size !== exp.size) {
@@ -132,7 +132,7 @@ function updateButtonState() {
   } else if (hackFile && !esFile) {
     btnPatch.textContent = "Falta cargar Pokémon Edición Negra 2 (España)";
   } else if (!hackFile && esFile) {
-    btnPatch.textContent = "Falta cargar Boundless Black 2 v1.0.6 (Inglés)";
+    btnPatch.textContent = "Falta cargar Boundless Black 2 v1.0.8 (Inglés)";
   } else {
     btnPatch.textContent = "Carga ambas ROMs para traducir";
   }
@@ -204,7 +204,7 @@ btnPatch.addEventListener("click", async () => {
     const hackBuffer = await hackFile.arrayBuffer();
     const esBuffer = esFile ? await esFile.arrayBuffer() : null;
 
-    const worker = new Worker("./worker.js?v=5", { type: "module" });
+    const worker = new Worker("./worker.js?v=6", { type: "module" });
     const transfers = esBuffer ? [hackBuffer, esBuffer] : [hackBuffer];
 
     worker.onmessage = (e) => {

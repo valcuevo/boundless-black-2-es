@@ -1,6 +1,6 @@
 {
-  "version": "1.0.6-ES-v1",
-  "output_filename": "Pokemon_Boundless_Black_2_v1.0.6_ES.nds",
+  "version": "1.0.8-ES-v1",
+  "output_filename": "Pokemon_Boundless_Black_2_v1.0.8_ES.nds",
   "expected_hack_rom": {
     "size": 536870912,
     "game_code": "IMWE",
@@ -13,7 +13,7 @@
     "game_code": "IRES",
     "header_crc16": 18120
   },
-  "expected_output_crc16": 39535,
+  "expected_output_crc16": 37990,
   "patches": {
     "a_0_0_2": {
       "target": "a/0/0/2",
@@ -46,11 +46,11 @@
       "target": "arm9.bin",
       "file": "parches/arm9.xordiff.gz",
       "src_size": 589988,
-      "dst_size": 590192,
-      "gz_size": 564536,
-      "src_crc32": 22421742,
-      "dst_crc32": 2156780803,
-      "src_body_crc32": 1398067245
+      "dst_size": 590336,
+      "gz_size": 565819,
+      "src_crc32": 1469104169,
+      "dst_crc32": 904505492,
+      "src_body_crc32": 93466858
     },
     "a_2_9_6": {
       "target": "a/2/9/6",

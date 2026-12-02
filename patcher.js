@@ -104,7 +104,7 @@ export function validateHackRom(romBytes, manifest) {
   if (romBytes.length !== exp.size) {
     throw new Error(
       `Tamaño incorrecto (${(romBytes.length / 1048576).toFixed(1)} MB). ` +
-        `Se esperaba Boundless Black 2 v1.0.6.nds de 512,0 MB exactos (536.870.912 bytes).`
+        `Se esperaba Boundless Black 2 v1.0.8.nds de 512,0 MB exactos (536.870.912 bytes).`
     );
   }
   const dv = new DataView(romBytes.buffer, romBytes.byteOffset, romBytes.byteLength);
@@ -116,19 +116,19 @@ export function validateHackRom(romBytes, manifest) {
   if (gameCode === manifest.expected_es_rom.game_code) {
     throw new Error(
       "Has cargado 'Pokémon Edición Negra 2 (España)' en el selector 1. " +
-        "Arriba debe ir 'Boundless Black 2 v1.0.6.nds' (inglés) y abajo la ROM española."
+        "Arriba debe ir 'Boundless Black 2 v1.0.8.nds' (inglés) y abajo la ROM española."
     );
   }
   if (gameCode !== exp.game_code || arm9Off !== exp.arm9_off || arm9Size !== exp.arm9_size) {
     throw new Error(
-      `Esta ROM no coincide con Boundless Black 2 v1.0.6 en inglés ` +
+      `Esta ROM no coincide con Boundless Black 2 v1.0.8 en inglés ` +
         `(código detectado: ${gameCode || "desconocido"}, arm9: 0x${arm9Off.toString(16)}). ` +
-        `Asegúrate de usar la ROM limpia sin parchear de Boundless Black 2 v1.0.6.`
+        `Asegúrate de usar la ROM limpia sin parchear de Boundless Black 2 v1.0.8.`
     );
   }
   if (hdrCrc !== exp.header_crc16) {
     throw new Error(
-      `La cabecera de la ROM no coincide con Boundless Black 2 v1.0.6 sin modificar ` +
+      `La cabecera de la ROM no coincide con Boundless Black 2 v1.0.8 sin modificar ` +
         `(CRC16=0x${hdrCrc.toString(16)}, esperado 0x${exp.header_crc16.toString(16)}).`
     );
   }
@@ -370,7 +370,7 @@ function getReservedIntervals(dv) {
  * Aplica los parches ES-ES (textos + arm9 + gráficos opcionales) directamente sobre hackRomBytes (in-place).
  *
  * @param {object} opts
- * @param {Uint8Array} opts.hackRomBytes - Bytes de Boundless Black 2 v1.0.6.nds (se modifica in-place para ahorrar RAM)
+ * @param {Uint8Array} opts.hackRomBytes - Bytes de Boundless Black 2 v1.0.8.nds (se modifica in-place para ahorrar RAM)
  * @param {Uint8Array|null} opts.esRomBytes - Bytes opcionales de Pokémon Edición Negra 2 (Spain)
  * @param {object} opts.manifest - Contenido de parches/manifest.json
  * @param {object} opts.rutasGraficos - Contenido de parches/rutas_graficos_es.json
@@ -386,7 +386,7 @@ export async function patchBoundlessBlack2({
   gzPatches,
   onProgress = () => {},
 }) {
-  onProgress(5, "Validando cabecera de Boundless Black 2 v1.0.6...");
+  onProgress(5, "Validando cabecera de Boundless Black 2 v1.0.8...");
   validateHackRom(hackRomBytes, manifest);
 
   if (esRomBytes) {

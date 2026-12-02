@@ -1,4 +1,4 @@
-import { patchBoundlessBlack2 } from "./patcher.js?v=5";
+import { patchBoundlessBlack2 } from "./patcher.js?v=6";
 
 self.onmessage = async (event) => {
   const { hackBuffer, esBuffer } = event.data;
@@ -9,17 +9,17 @@ self.onmessage = async (event) => {
 
   try {
     report(2, "Cargando manifiesto y parches comprimidos...");
-    const manifestRes = await fetch("./parches/manifest.json?v=5");
+    const manifestRes = await fetch("./parches/manifest.json?v=6");
     if (!manifestRes.ok) throw new Error("No se pudo cargar parches/manifest.json.");
     const manifest = await manifestRes.json();
 
     const [p2Res, p3Res, pkbRes, pdxRes, p9Res, gfxRes] = await Promise.all([
-      fetch(`./${manifest.patches.a_0_0_2.file}?v=5`),
-      fetch(`./${manifest.patches.a_0_0_3.file}?v=5`),
-      fetch(`./${manifest.patches.a_1_2_0.file}?v=5`),
-      fetch(`./${manifest.patches.a_2_9_6.file}?v=5`),
-      fetch(`./${manifest.patches.arm9.file}?v=5`),
-      esBuffer ? fetch(`./${manifest.rutas_graficos_file}?v=5`) : Promise.resolve(null),
+      fetch(`./${manifest.patches.a_0_0_2.file}?v=6`),
+      fetch(`./${manifest.patches.a_0_0_3.file}?v=6`),
+      fetch(`./${manifest.patches.a_1_2_0.file}?v=6`),
+      fetch(`./${manifest.patches.a_2_9_6.file}?v=6`),
+      fetch(`./${manifest.patches.arm9.file}?v=6`),
+      esBuffer ? fetch(`./${manifest.rutas_graficos_file}?v=6`) : Promise.resolve(null),
     ]);
 
     if (!p2Res.ok || !p3Res.ok || !pkbRes.ok || !pdxRes.ok || !p9Res.ok) {
